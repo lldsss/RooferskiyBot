@@ -172,6 +172,8 @@ OBJECTS = [
     # Фото: Stillhet, Wikimedia Commons, CC BY-SA 3.0.
     {'name': 'Арка Главного штаба', 'floors': 12, 'prim': 0.8, 'last_level': 1000,
      'image': 'https://upload.wikimedia.org/wikipedia/commons/6/6d/%D0%90%D1%80%D0%BA%D0%B0_%D0%B3%D0%BB%D0%B0%D0%B2._%D1%88%D1%82%D0%B0%D0%B1%D0%B0.jpg'},
+    {'name': 'ЖК Князь Александр Невский', 'floors': 35, 'prim': 0.3, 'last_level': 1000,
+     'image': 'https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_655257ae5a5b4562512cdf7d_655257b007d90c0298f4a754/scale_1200'},
 ]
 
 LEVELS = [
